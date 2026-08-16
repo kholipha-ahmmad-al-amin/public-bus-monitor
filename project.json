@@ -1,0 +1,17 @@
+{
+  "number": 261,
+  "name": "public-bus-monitor",
+  "title": "Public Bus Monitor",
+  "niche": "route transfer comparison for commuters",
+  "target_user": "transport planners",
+  "primary_skill": "JavaScript graph logic",
+  "secondary_skills": "Monitor, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "monitor a stream of records and surface threshold changes for route transfer comparison for commuters.",
+  "input_data": "event records",
+  "expected_output": "alert cards and evidence",
+  "uniqueness": "Domain public-bus addresses route transfer comparison for commuters; workflow monitor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 27,
+  "workflow_index": 1
+}
